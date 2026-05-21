@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/nse-logo.png" type="image/png">
+    <title>Privacy Policy | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="settings.html">Settings</a>
+        <a href="portal.html">Portal</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero legal-hero">
+        <p class="eyebrow">Legal</p>
+        <h1>Privacy Policy</h1>
+        <p>Last updated: April 30, 2026</p>
+      </section>
+
+      <section class="legal-section">
+        <article class="legal-card">
+          <h2>1. Information We Collect</h2>
+          <p>NSE-TECH may collect your name, email address, phone number, account type, course interests, booking requests, preferred dates, and messages you submit through forms.</p>
+
+          <h2>2. How We Use Information</h2>
+          <p>We use submitted information to process course enrollment requests, respond to therapy or advisory booking requests, improve our services, and communicate important platform updates.</p>
+
+          <h2>3. Therapy and Advisory Requests</h2>
+          <p>Information shared for therapy or business advisory requests is treated with care and used only to support scheduling, matching, preparation, and follow-up communication.</p>
+
+          <h2>4. Sharing Information</h2>
+          <p>We do not sell your personal information. We may share relevant details with approved therapists, advisors, instructors, or service providers only when needed to deliver the requested service.</p>
+
+          <h2>5. Data Security</h2>
+          <p>We aim to use reasonable technical and organizational safeguards to protect submitted information from unauthorized access, loss, misuse, or disclosure.</p>
+
+          <h2>6. Your Choices</h2>
+          <p>You may request access, correction, or deletion of your personal information by contacting NSE-TECH through the contact details listed on this site.</p>
+
+          <h2>7. Contact</h2>
+          <p>For privacy questions, contact <a href="mailto:nsetech5@gmail.com">nsetech5@gmail.com</a>.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html#home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+          <p>Learn practical skills, protect your wellbeing, and build with trusted business guidance.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X">x</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="services.html">Services</a>
+          <a href="blog.html">Blog</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="settings.html">Settings</a>
+          <a href="portal.html">Portal</a>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <button type="button" data-open-modal="course">Course Enrollment</button>
+          <button type="button" data-open-modal="therapy">Therapist Booking</button>
+          <button type="button" data-open-modal="advisor">Business Advisory</button>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:nsetech5@gmail.com">nsetech5@gmail.com</a>
+          <a href="tel:+2348135573629">+234 813 557 3629</a>
+          <span>Lagos, Nigeria</span>
+          <span>Mon-Fri, 9:00 AM-5:00 PM</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NSE-TECH. All rights reserved.</span>
+        <div>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="actionModal">
+      <form method="dialog" class="modal-card">
+        <button class="close-button" type="button" aria-label="Close">x</button>
+        <p class="eyebrow" id="modalLabel">NSE-TECH</p>
+        <h2 id="modalTitle">Start booking</h2>
+        <div class="booking-mode" data-booking-mode>
+          <label>
+            Full name
+            <input name="name" type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email address
+            <input name="email" type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Preferred date
+            <input name="date" type="date" />
+          </label>
+          <div class="course-enrollment-fields" data-course-only hidden>
+            <label>
+              Course interest
+              <select name="courseChoice">
+                <option value="">Select a course</option>
+                <option>Web Development Foundations</option>
+                <option>AI Productivity for Professionals</option>
+                <option>Startup Growth Strategy</option>
+              </select>
+            </label>
+            <label>
+              Experience level
+              <select name="experienceLevel">
+                <option value="">Select your level</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </label>
+            <label>
+              Learning goal
+              <textarea name="learningGoal" placeholder="What do you want this course to help you achieve?"></textarea>
+            </label>
+          </div>
+        </div>
+        <button class="submit-button" type="submit">Submit Request</button>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>

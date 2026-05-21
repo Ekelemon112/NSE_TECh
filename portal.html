@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/nse-logo.png" type="image/png">
+    <title>NSE-TECH Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="admin-settings.html">Admin Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="portal-section" data-portal-gate>
+        <div class="portal-card">
+          <p class="eyebrow">Owner Portal</p>
+          <h1>Admin access only</h1>
+          <p>Enter your portal passcode to upload courses, publish blog posts, and manage public content.</p>
+          <form class="settings-form" data-portal-login>
+            <label>
+              Portal passcode
+              <input name="adminPasscode" type="password" placeholder="Enter portal passcode" />
+            </label>
+            <button class="button button-primary" type="submit">Open Portal</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="portal-section" data-portal-workspace hidden>
+        <div class="portal-header">
+          <div>
+            <p class="eyebrow">NSE-TECH Portal</p>
+            <h1>Content management</h1>
+            <p>Uploads are saved locally and appear on the public Courses and Blog pages in this browser.</p>
+          </div>
+          <button class="button button-outline" type="button" data-admin-logout>Lock Portal</button>
+        </div>
+
+        <div class="portal-grid">
+          <article class="settings-panel">
+            <h2>Upload Course</h2>
+            <form class="settings-form" data-course-upload>
+              <label>Course title<input name="title" type="text" placeholder="Course title" required /></label>
+              <label>Level<input name="level" type="text" placeholder="Beginner, Intermediate, Founder..." required /></label>
+              <label>Duration<select name="duration" required><option value="">Select duration</option><option>1 week</option><option>2 weeks</option><option>3 weeks</option><option>4 weeks</option></select></label>
+              <label>Lessons<input name="lessons" type="text" placeholder="18 lessons" required /></label>
+              <label>Bonus<input name="bonus" type="text" placeholder="Certificate, Templates, Advisor review..." required /></label>
+              <label>Description<textarea name="description" placeholder="Course summary" required></textarea></label>
+              <label>Course audio or video<input name="courseMedia" type="file" accept="audio/*,video/*" /></label>
+              <button class="button button-primary" type="submit">Publish Course</button>
+            </form>
+          </article>
+
+          <article class="settings-panel">
+            <h2>Upload Blog Post</h2>
+            <form class="settings-form" data-post-upload>
+              <label>Post title<input name="title" type="text" placeholder="Blog title" required /></label>
+              <label>Category<input name="category" type="text" placeholder="Learning, Wellness, Business..." required /></label>
+              <label>Excerpt<textarea name="excerpt" placeholder="Short article preview" required></textarea></label>
+              <label>Blog photo or video<input name="postMedia" type="file" accept="image/*,video/*" /></label>
+              <button class="button button-primary" type="submit">Publish Post</button>
+            </form>
+          </article>
+
+          <article class="settings-panel">
+            <h2>Uploaded Courses</h2>
+            <ul class="portal-list" data-admin-course-list></ul>
+          </article>
+
+          <article class="settings-panel">
+            <h2>Uploaded Blog Posts</h2>
+            <ul class="portal-list" data-admin-post-list></ul>
+          </article>
+
+          <article class="settings-panel">
+            <h2>Payment Confirmations</h2>
+            <ul class="portal-list" data-admin-payment-list></ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html#home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+          <p>Learn practical skills, protect your wellbeing, and build with trusted business guidance.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="settings.html">Settings</a>
+          <a href="courses.html">Courses</a>
+          <a href="blog.html">Blog</a>
+        </div>
+        <div>
+          <h2>Owner</h2>
+          <a href="portal.html">Portal</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:nsetech5@gmail.com">nsetech5@gmail.com</a>
+          <a href="tel:+2348135573629">+234 813 557 3629</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NSE-TECH. All rights reserved.</span>
+        <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/nse-logo.png" type="image/png">
+    <title>Dashboard | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="class.html">Class</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="admin-settings.html">Admin Settings</a>
+        <a href="portal.html">Portal</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="app-shell">
+        <aside class="app-sidebar">
+          <a class="is-active" href="dashboard.html">Overview</a>
+          <a href="courses.html">My Courses</a>
+          <a href="services.html">Bookings</a>
+          <a href="admin-settings.html">Admin Settings</a>
+        </aside>
+
+        <div class="app-content">
+          <section class="dashboard-hero">
+            <div>
+              <p class="eyebrow">Member Dashboard</p>
+              <h1>Welcome back</h1>
+              <p>Your learning, bookings, and growth actions are organized in one place.</p>
+            </div>
+            <button class="button button-primary" type="button" data-open-modal="course">Enroll in Course</button>
+          </section>
+
+          <section class="metric-grid" aria-label="Dashboard metrics">
+            <article><span>Courses</span><strong>3</strong><p>Active learning paths</p></article>
+            <article><span>Progress</span><strong>68%</strong><p>Average completion</p></article>
+            <article><span>Bookings</span><strong>2</strong><p>Upcoming sessions</p></article>
+            <article><span>Tasks</span><strong>5</strong><p>Open action items</p></article>
+          </section>
+
+          <section class="dashboard-grid">
+            <article class="dashboard-panel">
+              <div class="panel-heading">
+                <h2>Active Courses</h2>
+                <a href="courses.html">View all</a>
+              </div>
+              <div class="progress-list" data-dashboard-enrollments>
+                <div>
+                  <strong>AI Productivity for Professionals</strong>
+                  <span>72% complete</span>
+                  <progress value="72" max="100"></progress>
+                </div>
+                <div>
+                  <strong>Startup Growth Strategy</strong>
+                  <span>54% complete</span>
+                  <progress value="54" max="100"></progress>
+                </div>
+                <div>
+                  <strong>Finance Basics for Entrepreneurs</strong>
+                  <span>33% complete</span>
+                  <progress value="33" max="100"></progress>
+                </div>
+              </div>
+            </article>
+
+            <article class="dashboard-panel">
+              <div class="panel-heading">
+                <h2>Upcoming Sessions</h2>
+                <a href="services.html">Book more</a>
+              </div>
+              <div class="session-list" data-dashboard-bookings>
+                <div><span>Therapy</span><strong>Dr. Sarah Johnson</strong><p>Friday, 10:00 AM</p></div>
+                <div><span>Business Advisory</span><strong>Michael Ade</strong><p>Monday, 2:30 PM</p></div>
+              </div>
+            </article>
+
+            <article class="dashboard-panel wide-panel">
+              <div class="panel-heading">
+                <h2>Recommended Next Steps</h2>
+                <a href="blog.html">Read resources</a>
+              </div>
+              <div class="action-list">
+                <button type="button" data-open-modal="course">Complete your course enrollment details</button>
+                <button type="button" data-open-modal="advisor">Book a strategy review for your business idea</button>
+                <button type="button" data-open-modal="therapy">Schedule a wellness check-in this month</button>
+              </div>
+            </article>
+
+            <article class="dashboard-panel">
+              <div class="panel-heading">
+                <h2>Portal Course Uploads</h2>
+                <a href="courses.html">View Courses</a>
+              </div>
+              <div class="session-list" data-dashboard-courses>
+                <div><span>Portal</span><strong>No uploaded courses yet</strong><p>Courses uploaded from Portal will appear here.</p></div>
+              </div>
+            </article>
+
+            <article class="dashboard-panel">
+              <div class="panel-heading">
+                <h2>Portal Blog Uploads</h2>
+                <a href="blog.html">View Blog</a>
+              </div>
+              <div class="session-list" data-dashboard-posts>
+                <div><span>Portal</span><strong>No uploaded blog posts yet</strong><p>Blog posts uploaded from Portal will appear here.</p></div>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html#home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+          <p>Learn practical skills, protect your wellbeing, and build with trusted business guidance.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X">x</a><a href="https://www.instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <a href="about.html">About</a><a href="courses.html">Courses</a><a href="services.html">Services</a><a href="blog.html">Blog</a><a href="dashboard.html">Dashboard</a><a href="settings.html">Settings</a>
+          <a href="class.html">Class</a>
+          <a href="portal.html">Portal</a>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <button type="button" data-open-modal="course">Course Enrollment</button>
+          <button type="button" data-open-modal="therapy">Therapist Booking</button>
+          <button type="button" data-open-modal="advisor">Business Advisory</button>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:nsetech5@gmail.com">nsetech5@gmail.com</a><a href="tel:+2348135573629">+234 813 557 3629</a><span>Lagos, Nigeria</span><span>Mon-Fri, 9:00 AM-5:00 PM</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NSE-TECH. All rights reserved.</span>
+        <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="actionModal">
+      <form method="dialog" class="modal-card">
+        <button class="close-button" type="button" aria-label="Close">x</button>
+        <p class="eyebrow" id="modalLabel">NSE-TECH</p>
+        <h2 id="modalTitle">Start booking</h2>
+        <div class="booking-mode" data-booking-mode>
+          <label>Full name<input name="name" type="text" placeholder="Your name" /></label>
+          <label>Email address<input name="email" type="email" placeholder="you@example.com" /></label>
+          <label>Preferred date<input name="date" type="date" /></label>
+          <div class="course-enrollment-fields" data-course-only hidden>
+            <label>Course interest<select name="courseChoice"><option value="">Select a course</option><option>Web Development Foundations</option><option>AI Productivity for Professionals</option><option>Startup Growth Strategy</option></select></label>
+            <label>Experience level<select name="experienceLevel"><option value="">Select your level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+            <label>Learning goal<textarea name="learningGoal" placeholder="What do you want this course to help you achieve?"></textarea></label>
+          </div>
+        </div>
+        <button class="submit-button" type="submit">Submit Request</button>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>

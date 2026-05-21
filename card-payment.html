@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Payment | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="courses.html">Courses</a>
+        <a href="class.html">Class</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="payment-shell">
+        <article class="payment-summary">
+          <p class="eyebrow">Card Payment</p>
+          <h1>Submit online payment reference</h1>
+          <p class="payment-note" data-payment-step-info>Step 2 of 4: Pay with your secure processor and submit proof.</p>
+          <p data-payment-course>Your selected course will appear here.</p>
+          <div class="payment-price">
+            <span>Amount due</span>
+            <strong>NGN 25,000</strong>
+          </div>
+          <p class="payment-note">Do not enter raw card numbers on this static site. Pay through your approved processor, then submit the reference or receipt here for NSE admin confirmation.</p>
+        </article>
+
+        <article class="payment-card">
+          <h2>Online Payment Details</h2>
+          <form class="settings-form" data-card-payment-form>
+            <label>
+              Name on payment
+              <input name="payerName" type="text" placeholder="Your full name" required />
+            </label>
+            <label>
+              Payment channel
+              <select name="paymentChannel" required>
+                <option value="">Select channel</option>
+                <option value="Paystack">Paystack</option>
+                <option value="Flutterwave">Flutterwave</option>
+                <option value="POS">POS</option>
+                <option value="Other secure checkout">Other secure checkout</option>
+              </select>
+            </label>
+            <label>
+              Payment reference
+              <input name="paymentReference" type="text" placeholder="Transaction/reference number" required />
+            </label>
+            <label>
+              Payment receipt
+              <input name="paymentSlip" type="file" accept="image/*,.pdf" required />
+            </label>
+            <button class="button button-primary" type="submit">Submit for Confirmation</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Transfer | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="courses.html">Courses</a>
+        <a href="class.html">Class</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="payment-shell">
+        <article class="payment-summary">
+          <p class="eyebrow">Bank Transfer</p>
+          <h1>Transfer To NSE Account</h1>
+          <p class="payment-note" data-payment-step-info>Step 2 of 4: Transfer funds, then upload slip.</p>
+          <p data-payment-course>Your selected course will appear here.</p>
+          <div class="payment-price">
+            <span>Amount due</span>
+            <strong>NGN 25,000</strong>
+          </div>
+          <div class="payment-note">
+            <p><strong>NSE Account Name:</strong> <span data-nse-account-name>NSE-TECH Education Platform</span></p>
+            <p><strong>Bank:</strong> <span data-nse-bank-name>First Bank</span></p>
+            <p><strong>Account Number:</strong> <span data-nse-account-number>0012345678</span></p>
+          </div>
+        </article>
+
+        <article class="payment-card">
+          <h2>Transfer Confirmation</h2>
+          <form class="settings-form" data-bank-transfer-form>
+            <button class="button" type="button" data-transfer-paid>I've Made Payment</button>
+            <p class="payment-note" data-transfer-status>Complete transfer first, then click "I've Made Payment".</p>
+            <div data-transfer-confirmation hidden>
+            <label>
+              Sender account name
+              <input name="senderAccountName" type="text" placeholder="Account holder name" required />
+            </label>
+            <label>
+              Sender bank
+              <input name="senderBank" type="text" placeholder="Bank name used for transfer" required />
+            </label>
+            <label>
+              Transfer reference
+              <input name="paymentReference" type="text" placeholder="Transaction/reference number" required />
+            </label>
+            <label>
+              Payment slip
+              <input name="paymentSlip" type="file" accept="image/*,.pdf" required />
+            </label>
+            <button class="button button-primary" type="submit">Submit for Confirmation</button>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/nse-logo.png" type="image/png">
+    <title>NSE-TECH | D-View</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="portal.html">Portal</a>
+        <a href="admin-settings.html">Admin Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="app-shell">
+        <aside class="app-sidebar">
+          <a href="dashboard.html">Admin Dashboard</a>
+          <a href="portal.html">Portal Uploads</a>
+          <a class="is-active" href="admin-settings.html">Admin Settings</a>
+          <a href="settings.html">User Settings</a>
+        </aside>
+
+        <div class="app-content">
+          <section class="dashboard-hero">
+            <div>
+              <p class="eyebrow">Admin Settings</p>
+              <h1>Control portal and content behavior</h1>
+              <p>These settings are separate from the public user account settings.</p>
+            </div>
+            <button class="button button-outline" type="button" data-admin-lock>Lock Admin</button>
+          </section>
+
+          <section class="settings-grid">
+            <article class="settings-panel">
+              <h2>Portal Access</h2>
+              <form class="settings-form">
+                <label>Portal passcode<input type="text" value="NSE-ADMIN-2026" readonly /></label>
+                <label>Admin email<input type="email" value="nsetech5@gmail.com" /></label>
+                <button class="button button-primary" type="button">Save Admin Contact</button>
+              </form>
+            </article>
+
+            <article class="settings-panel">
+              <h2>Publishing Defaults</h2>
+              <div class="toggle-list">
+                <label><input type="checkbox" checked /> Show uploaded courses publicly</label>
+                <label><input type="checkbox" checked /> Show uploaded blog posts publicly</label>
+                <label><input type="checkbox" checked /> Reflect uploads on dashboard</label>
+                <label><input type="checkbox" /> Require review before publishing</label>
+              </div>
+            </article>
+
+            <article class="settings-panel">
+              <h2>Media Rules</h2>
+              <form class="settings-form">
+                <label>Course media allowed<select><option>Audio and video</option><option>Video only</option><option>Audio only</option></select></label>
+                <label>Blog media allowed<select><option>Photo and video</option><option>Photo only</option><option>Video only</option></select></label>
+                <label>Recommended max file size<input type="text" value="Small files for browser storage" /></label>
+              </form>
+            </article>
+
+            <article class="settings-panel">
+              <h2>Admin Tools</h2>
+              <div class="action-list">
+                <a class="button button-primary" href="portal.html">Open Portal</a>
+                <a class="button button-outline" href="dashboard.html">View Admin Dashboard</a>
+                <button class="button button-outline" type="button" data-clear-demo-data>Clear Demo Upload Data</button>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html#home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+          <p>Admin controls for NSE-TECH portal content and publishing.</p>
+        </div>
+        <div>
+          <h2>Admin</h2>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="portal.html">Portal</a>
+          <a href="admin-settings.html">Admin Settings</a>
+        </div>
+        <div>
+          <h2>Public</h2>
+          <a href="courses.html">Courses</a>
+          <a href="blog.html">Blog</a>
+          <a href="settings.html">User Settings</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NSE-TECH. All rights reserved.</span>
+        <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

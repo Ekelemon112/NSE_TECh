@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="./assets/nse-logo.png" type="image/png">
+    <title>My Class | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="class.html">Class</a>
+        <a href="payment.html">Payment</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="app-shell">
+        <aside class="app-sidebar">
+          <a class="is-active" href="class.html">My Class</a>
+          <a href="courses.html">Courses</a>
+          <a href="settings.html">Settings</a>
+        </aside>
+
+        <div class="app-content">
+          <section class="dashboard-hero">
+            <div>
+              <p class="eyebrow">Class Access Granted</p>
+              <h1 data-class-title>Welcome to your NSE-TECH class</h1>
+              <p data-class-summary>Your enrollment was successful. Start with the first module and continue at your own pace.</p>
+            </div>
+            <button class="button button-primary" type="button" data-start-module>Start Module</button>
+          </section>
+
+          <section class="class-player" id="module-player" data-module-player>
+            <div>
+              <p class="eyebrow">Now Learning</p>
+              <h2 data-active-module-title>Select a module to begin</h2>
+              <p data-active-module-copy>Your current lesson details will appear here when you start a module.</p>
+            </div>
+            <div data-class-media></div>
+            <div class="class-actions">
+              <button class="button button-primary" type="button" data-complete-module>Mark Complete</button>
+              <a class="button button-outline" href="services.html">Get Support</a>
+            </div>
+          </section>
+
+          <section class="dashboard-grid module-grid" id="modules">
+            <article class="dashboard-panel module-card" data-module-card data-module-index="0">
+              <div class="panel-heading">
+                <h2>Week 1: Foundations</h2>
+                <span class="course-level">Open</span>
+              </div>
+              <p>Set your learning goal, understand the course structure, and complete your first practical task.</p>
+              <progress value="20" max="100"></progress>
+              <button class="button button-outline" type="button" data-open-module>Open Module</button>
+            </article>
+
+            <article class="dashboard-panel module-card" data-module-card data-module-index="1">
+              <div class="panel-heading">
+                <h2>Week 2: Practical Skills</h2>
+                <span class="course-level">Next</span>
+              </div>
+              <p>Work through guided lessons, examples, and exercises designed for real-world application.</p>
+              <progress value="0" max="100"></progress>
+              <button class="button button-outline" type="button" data-open-module>Open Module</button>
+            </article>
+
+            <article class="dashboard-panel module-card" data-module-card data-module-index="2">
+              <div class="panel-heading">
+                <h2>Week 3: Project Work</h2>
+                <span class="course-level">Project</span>
+              </div>
+              <p>Apply what you learned by completing a project or action plan for your career or business.</p>
+              <progress value="0" max="100"></progress>
+              <button class="button button-outline" type="button" data-open-module>Open Module</button>
+            </article>
+
+            <article class="dashboard-panel module-card" data-module-card data-module-index="3">
+              <div class="panel-heading">
+                <h2>Week 4: Review & Next Steps</h2>
+                <span class="course-level">Review</span>
+              </div>
+              <p>Review your learning, complete your checklist, and decide your next course or support session.</p>
+              <progress value="0" max="100"></progress>
+              <button class="button button-outline" type="button" data-open-module>Open Module</button>
+            </article>
+          </section>
+
+          <section class="assessment-section" data-assessment-section>
+            <div class="assessment-header">
+              <div>
+                <p class="eyebrow">Final Assessment</p>
+                <h2>Certificate Test</h2>
+                <p data-assessment-status>Your certificate test unlocks after all four weekly modules are completed.</p>
+              </div>
+              <span class="course-level" data-assessment-badge>Locked</span>
+            </div>
+
+            <form class="assessment-form" data-assessment-form hidden>
+              <label>
+                1. What is the best way to make progress in a course?
+                <select name="q1" required>
+                  <option value="">Choose answer</option>
+                  <option value="wrong">Skip lessons and wait for motivation</option>
+                  <option value="correct">Follow modules, practice, and review feedback</option>
+                  <option value="wrong">Only read the titles</option>
+                </select>
+              </label>
+              <label>
+                2. What should you do when you need support?
+                <select name="q2" required>
+                  <option value="">Choose answer</option>
+                  <option value="correct">Ask for help or book a relevant support session</option>
+                  <option value="wrong">Ignore the challenge completely</option>
+                  <option value="wrong">Stop learning permanently</option>
+                </select>
+              </label>
+              <label>
+                3. What proves course completion best?
+                <select name="q3" required>
+                  <option value="">Choose answer</option>
+                  <option value="wrong">Opening the page once</option>
+                  <option value="correct">Completing modules and passing the assessment</option>
+                  <option value="wrong">Closing the browser</option>
+                </select>
+              </label>
+              <button class="button button-primary" type="submit">Submit Test</button>
+            </form>
+
+            <article class="certificate-card" data-certificate-card hidden>
+              <div class="certificate-ribbon">Verified Certificate</div>
+              <div class="certificate-seal">NSE</div>
+              <p class="eyebrow">NSE-TECH Education Platform</p>
+              <h2>Certificate of Completion</h2>
+              <p class="certificate-line">This certificate is proudly presented to</p>
+              <strong data-certificate-name>NSE-TECH Member</strong>
+              <p class="certificate-line">for successfully completing the four-week course</p>
+              <h3 data-certificate-course>NSE-TECH Course</h3>
+              <p class="certificate-line">Issued by NSE-TECH Education Platform</p>
+              <div class="certificate-signatures">
+                <span>Program Director</span>
+                <span>Platform Registrar</span>
+              </div>
+              <div class="certificate-meta">
+                <span data-certificate-date>Issued date</span>
+                <span data-certificate-id>Certificate ID</span>
+              </div>
+              <button class="button button-primary" type="button" data-download-certificate>Download PDF Certificate</button>
+            </article>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html#home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+          <p>Learn practical skills, protect your wellbeing, and build with trusted business guidance.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <a href="courses.html">Courses</a>
+          <a href="class.html">Class</a>
+          <a href="payment.html">Payment</a>
+          <a href="settings.html">Settings</a>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:nsetech5@gmail.com">nsetech5@gmail.com</a>
+          <a href="tel:+2348135573629">+234 813 557 3629</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NSE-TECH. All rights reserved.</span>
+        <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="actionModal">
+      <form method="dialog" class="modal-card">
+        <button class="close-button" type="button" aria-label="Close">x</button>
+        <p class="eyebrow" id="modalLabel">NSE-TECH</p>
+        <h2 id="modalTitle">Start booking</h2>
+        <div class="booking-mode" data-booking-mode>
+          <label>Full name<input name="name" type="text" placeholder="Your name" /></label>
+          <label>Email address<input name="email" type="email" placeholder="you@example.com" /></label>
+          <label>Preferred date<input name="date" type="date" /></label>
+        </div>
+        <button class="submit-button" type="submit">Submit Request</button>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>

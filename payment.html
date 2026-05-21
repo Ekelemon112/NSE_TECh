@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment | NSE-TECH</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="motion-field" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="NSE-TECH home"><img src="assets/nse-logo.png" alt="NSE-TECH" /></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="courses.html">Courses</a>
+        <a href="class.html">Class</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="payment-shell">
+        <article class="payment-summary">
+          <p class="eyebrow">Course Payment</p>
+          <h1>Choose how you want to complete payment</h1>
+          <p class="payment-note" data-payment-step-info>Step 1 of 4: Choose your payment method.</p>
+          <p data-payment-course>Your selected course will appear here.</p>
+          <div class="payment-price">
+            <span>Amount due</span>
+            <strong>NGN 25,000</strong>
+          </div>
+          <ol class="payment-steps">
+            <li>Choose card or bank transfer.</li>
+            <li>Complete payment through your preferred channel.</li>
+            <li>Upload proof or reference for admin confirmation.</li>
+            <li>Class access unlocks after confirmation.</li>
+          </ol>
+        </article>
+
+        <article class="payment-card">
+          <h2>Select Payment Method</h2>
+          <form class="settings-form" data-payment-form>
+            <div class="payment-method-grid">
+              <label class="payment-method-card">
+                <input type="radio" name="paymentMethod" value="Card" required />
+                <span>Card or online checkout</span>
+                <strong>Use a secure processor reference</strong>
+              </label>
+              <label class="payment-method-card">
+                <input type="radio" name="paymentMethod" value="Bank Transfer" required />
+                <span>Bank transfer</span>
+                <strong>Generate transfer account details</strong>
+              </label>
+            </div>
+            <button class="button button-primary" type="submit">Continue</button>
+          </form>
+        </article>
+
+        <article class="payment-card wide-payment-card">
+          <h2>Payment History</h2>
+          <div class="session-list" data-payment-history>
+            <div><span>No payment history</span><strong>Submit payment details to begin.</strong><p>Your payment status will appear here.</p></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
